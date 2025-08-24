@@ -1,0 +1,46 @@
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\Blood link.exe.config
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\Blood link.exe
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\Blood link.pdb
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\Guna.UI2.dll
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood link.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.login.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.Splash.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.Properties.Resources.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood link.csproj.GenerateResource.cache
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood link.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood link.csproj.CopyComplete
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.Mainfram.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\Bunifu.UI.WinForms.BunifuTextbox.dll
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\Bunifu.Licensing.dll
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.Bloodstock.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.Bloodtransfert.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.Dashboard.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.Donar.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.Patient.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.View_Donar.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.view_patient.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.Donateblood.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.Employee.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\Blood_link.AdminLogin.resources
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\Bunifu.UI.WinForms.BunifuTextbox.dll
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\Guna.UI2.dll
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\Bunifu.Licensing.dll
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\login.pdb
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\login.exe
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\login.pdb
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\login.dll.config
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\login.dll
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\login.exe.config
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\login.exe.licenses
+C:\Users\Lenovo\source\repos\Blood link\Blood link\obj\Debug\login.exe
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\reusable\login.exe.config
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\reusable\login.exe
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\reusable\login.pdb
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\reusable\Bunifu.UI.WinForms.BunifuTextbox.dll
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\reusable\Guna.UI2.dll
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\reusable\Bunifu.Licensing.dll
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\reusable\bin\login.exe.config
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\reusable\bin\login.exe
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\reusable\bin\login.pdb
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\reusable\bin\Guna.UI2.dll
+C:\Users\Lenovo\source\repos\Blood link\Blood link\bin\Debug\bin\reusable\bin\Bunifu.Licensing.dll
